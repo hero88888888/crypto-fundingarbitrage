@@ -1,0 +1,16 @@
+include README.md
+include README_PACKAGE.md
+include LICENSE
+include requirements.txt
+include .env.example
+include CHANGELOG.md
+include VERSION
+
+recursive-include cryptoarb *.py *.yaml *.json *.html
+recursive-include examples *.py *.ipynb
+recursive-include docs *.rst *.md
+recursive-include tests *.py
+
+global-exclude __pycache__
+global-exclude *.py[co]
+global-exclude .DS_Store
